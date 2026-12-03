@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.syedaaimenfatima.twa",
+        "sha256_cert_fingerprints": ["A7:22:D8:92:80:5C:B5:F3:7D:E0:65:E2:B0:B2:D8:1B:6F:5B:5F:48:E8:48:34:16:CB:19:F8:CA:FD:A5:62:A5"]
+      }
+    }]
